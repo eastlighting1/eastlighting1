@@ -1,12 +1,13 @@
 # Donghyeon Kim
 
+
 Applied AI researcher building deployable conversational AI and medical AI systems.
 
 - Interested in NLP, medical AI, evaluation, and MLOps
 - Focused on reproducible experiments and practical delivery
 - Bridging research, engineering, and documentation
 
-[Resume](https://github.com/user-attachments/files/36048692/_._V5.pdf) · [Portfolio - Basic](https://github.com/user-attachments/files/36048246/_._V5_.pdf) · [Portfolio - Detailed](https://github.com/user-attachments/files/36048262/_._V5_.pdf) · [Portfolio - PT](https://github.com/user-attachments/files/36048263/_._V5_.pdf)
+[Resume](https://github.com/user-attachments/files/36048692/_._V5.pdf) · [Portfolio - Basic](https://github.com/user-attachments/files/36048246/_._V5_.pdf) · [Portfolio - Detailed](https://github.com/user-attachments/files/36048953/_._V5_.pdf) · [Portfolio - PT](https://github.com/user-attachments/files/36048263/_._V5_.pdf)
 
 <br>
 
